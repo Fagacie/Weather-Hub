@@ -154,6 +154,7 @@ function checkSevereWeatherAlerts(data) {
     alerts.push({ event: 'High Wind Advisory', description: `Wind speed is ${formatWindSpeed(conditions.windSpeed)}. Secure loose objects outdoors.` });
   }
 
+  card.hidden = false;
   card.style.display = '';
   if (alerts.length > 0) {
     const alert = alerts[0];
