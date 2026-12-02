@@ -14,8 +14,8 @@ const googleMapsApiKey = defineSecret('GOOGLE_MAPS_API_KEY');
 const googleMapsServerKey = defineSecret('GOOGLE_MAPS_SERVER_KEY');
 
 const ALLOWED_ORIGINS = new Set([
-  'https://weather-hub-5ccbb.web.app',
-  'https://weather-hub-5ccbb.firebaseapp.com',
+  'https://weather-hub-9c3f8.web.app',
+  'https://weather-hub-9c3f8.firebaseapp.com',
   'http://localhost:5173',
   'http://localhost:4173',
   'http://127.0.0.1:5173',

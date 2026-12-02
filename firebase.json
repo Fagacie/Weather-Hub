@@ -9,6 +9,7 @@
     "rules": "database.rules.json"
   },
   "hosting": {
+    "site": "weather-hub-9c3f8",
     "public": "dist",
     "ignore": [
       "firebase.json",
